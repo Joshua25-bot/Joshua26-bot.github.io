@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Urbano - Rutas y Horarios</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #FFD500;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        header {
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin: 0;
+        }
+
+        .bus-img {
+            max-width: 300px;
+            margin-top: 10px;
+        }
+
+        section {
+            margin: 20px;
+            padding: 15px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .rutas ol {
+            text-align: left;
+            max-width: 500px;
+            margin: auto;
+        }
+
+        .rutas a {
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .rutas a:hover {
+            color: #FF6600;
+        }
+
+        .tabla-horarios {
+            font-size: 1.1em;
+        }
+
+        .contacto {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 20px;
+            padding: 10px;
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>EL URBANO</h1>
+        <img src="https://png.pngtree.com/png-vector/20220623/ourmid/pngtree-yellow-bus-transparent-png-free-vector-clipart-png-image_5280925.png" alt="Autobús El Urbano" class="bus-img">
+    </header>
+
+    <main>
+        <section class="rutas">
+            <h2>RUTAS</h2>
+            <ol>
+                <li><a href="https://www.google.com/maps?q=Hospital+San+Isidro,+Tocoa+Colón+Honduras" target="_blank">Hospital San Isidro</a></li>
+                <li><a href="https://maps.app.goo.gl/wudLqEnyqzUsBKC7A" target="_blank">Punto de Sonaguera</a></li>
+                <li><a href="https://www.google.com/maps?q=Mercado,+Tocoa+Colón+Honduras" target="_blank">Mercado</a></li>
+                <li><a href="https://www.google.com/maps?q=Despensa+Familiar,+Tocoa+Colón+Honduras" target="_blank">Despensa Familiar y el Parque</a></li>
+                <li><a href="https://www.google.com/maps?q=Carrion,+Tocoa+Colón+Honduras" target="_blank">Carrion</a></li>
+                <li><a href="https://www.google.com/maps?q=Repostería+Lulú,+Tocoa+Colón+Honduras" target="_blank">Repostería Lulú</a></li>
+                <li><a href="https://www.google.com/maps?q=Little+Caesars,+Tocoa+Colón+Honduras" target="_blank">Little Cesar</a></li>
+                <li><a href="https://www.google.com/maps?q=Instituto+Froylán+Turcios,+Tocoa+Colón+Honduras" target="_blank">Inst. Froylan Turcios</a></li>
+                <li><a href="https://www.google.com/maps?q=Instituto+Ramón+Rosa,+Tocoa+Colón+Honduras" target="_blank">Inst. Ramón Rosa Nuevo</a></li>
+                <li><a href="https://www.google.com/maps?q=Calle+Chela,+Tocoa+Colón+Honduras" target="_blank">Calle Chela</a></li>
+                <li><a href="https://www.google.com/maps?q=Colonia+Salomón,+Tocoa+Colón+Honduras" target="_blank">Colonia Salomón</a></li>
+            </ol>
+        </section>
+
+        <section class="horarios">
+            <h2>HORARIOS</h2>
+            <div class="tabla-horarios">
+                <h3>Salidas del Hospital San Isidro hacia la Col. Salomón</h3>
+                <p>9:10 am | 10:10 am | 11:10 am | 1:20 pm | 3:10 pm | 4:10 pm | 5:10 pm</p>
+
+                <h3>Salidas de la Col. Salomón hacia el Hospital San Isidro</h3>
+                <p>6:30 am | 7:30 am | 8:30 am | 9:30 am | 10:30 am | 11:40 am | 1:30 pm | 3:30 pm | 4:30 pm | 5:30 pm</p>
+            </div>
+        </section>
+
+        <section class="contacto">
+            <p>📲 Contáctanos para más información: 
+                <a href="https://wa.me/50432487201" target="_blank">3248-7201</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 El Urbano - Tocoa, Colón, Honduras</p>
+    </footer>
+
+    <script>
+        console.log("Página de El Urbano cargada correctamente ✅");
+
+        document.querySelector(".contacto a").addEventListener("click", function() {
+            alert("Se abrirá WhatsApp para contactar a El Urbano 🚍");
+        });
+    </script>
+</body>
+</html>
